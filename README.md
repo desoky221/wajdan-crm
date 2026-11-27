@@ -1,4 +1,4 @@
-# 🏢 Wajdan CRM AI (Agent Flow)
+# Wajdan CRM AI (Agent Flow)
 
 A real-estate CRM where sales reps work their leads, talk to customers on WhatsApp and close deals in one place. Admins and managers get dashboards, lead distribution and live monitoring.
 
@@ -27,4 +27,4 @@ A real-estate CRM where sales reps work their leads, talk to customers on WhatsA
 ## Tech stack
 Node.js · Express · MySQL / PostgreSQL · Drizzle ORM · Socket.IO · Claude API · MCP · AWS (S3, SSM) · Expo · Docker · PM2 · Jest
 
-> 🔒 **Source code is private** (client/team project). This page shows what was built and the result. Happy to walk through the code and architecture in an interview.
+> **Source code is private** (client/team project). This page shows what was built and the result. Happy to walk through the code and architecture in an interview.
